@@ -1,3 +1,5 @@
+> **Retired on 2026-12-11 for Hermes 1.0.2.** Hot Hermes kept connections open, but switching agents was no faster. [Read the timing results](docs/hermes-1.0.2-assessment.md).
+
 # Hot Hermes 0.1.2 — experimental test package
 
 ![Hot Hermes](docs/hot-hermes.png)
